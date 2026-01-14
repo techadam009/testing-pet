@@ -1,0 +1,273 @@
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@300;400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Sanctuary Palette - Primary Colors */
+    --color-primary: #4A90A4; /* Trustworthy calm - custom teal */
+    --color-primary-50: #EEF6F8; /* Lightest teal */
+    --color-primary-100: #D4E9EF; /* Very light teal */
+    --color-primary-200: #A9D3DF; /* Light teal */
+    --color-primary-300: #7EBDCF; /* Medium-light teal */
+    --color-primary-400: #64A9BE; /* Medium teal */
+    --color-primary-500: #4A90A4; /* Base primary */
+    --color-primary-600: #3B7383; /* Dark teal */
+    --color-primary-700: #2C5662; /* Darker teal */
+    --color-primary-800: #1E3A42; /* Very dark teal */
+    --color-primary-900: #0F1D21; /* Darkest teal */
+
+    /* Secondary Colors - Nurturing Growth */
+    --color-secondary: #7BB3A0; /* Gentle healing energy - custom green */
+    --color-secondary-50: #F0F8F5; /* Lightest green */
+    --color-secondary-100: #D9EEE6; /* Very light green */
+    --color-secondary-200: #B3DDCD; /* Light green */
+    --color-secondary-300: #9DCBB9; /* Medium-light green */
+    --color-secondary-400: #8CC2AD; /* Medium green */
+    --color-secondary-500: #7BB3A0; /* Base secondary */
+    --color-secondary-600: #628F80; /* Dark green */
+    --color-secondary-700: #4A6B60; /* Darker green */
+    --color-secondary-800: #314840; /* Very dark green */
+    --color-secondary-900: #192420; /* Darkest green */
+
+    /* Accent Colors - Warm Encouragement */
+    --color-accent: #F4A261; /* Joyful pet moments - custom orange */
+    --color-accent-50: #FEF6F0; /* Lightest orange */
+    --color-accent-100: #FCE8D8; /* Very light orange */
+    --color-accent-200: #F9D1B1; /* Light orange */
+    --color-accent-300: #F7BA89; /* Medium-light orange */
+    --color-accent-400: #F5AE75; /* Medium orange */
+    --color-accent-500: #F4A261; /* Base accent */
+    --color-accent-600: #C3824E; /* Dark orange */
+    --color-accent-700: #92613A; /* Darker orange */
+    --color-accent-800: #624127; /* Very dark orange */
+    --color-accent-900: #312013; /* Darkest orange */
+
+    /* Background Colors */
+    --color-background: #FEFEFE; /* Clean sanctuary - near white */
+    --color-surface: #F8F9FA; /* Subtle depth - light gray */
+    --color-surface-hover: #F1F3F5; /* Surface hover state */
+
+    /* Text Colors */
+    --color-text-primary: #2C3E50; /* Clear communication - dark blue-gray */
+    --color-text-secondary: #6C757D; /* Supporting information - medium gray */
+    --color-text-tertiary: #ADB5BD; /* Subtle text - light gray */
+    --color-text-inverse: #FFFFFF; /* White text for dark backgrounds */
+
+    /* Semantic Colors */
+    --color-success: #52C41A; /* Positive health outcomes - green-500 */
+    --color-success-light: #B7EB8F; /* Light success - green-300 */
+    --color-success-dark: #389E0D; /* Dark success - green-700 */
+    
+    --color-warning: #FAAD14; /* Caring caution - yellow-500 */
+    --color-warning-light: #FFE58F; /* Light warning - yellow-300 */
+    --color-warning-dark: #D48806; /* Dark warning - yellow-700 */
+    
+    --color-error: #FF4D4F; /* Urgent care - red-500 */
+    --color-error-light: #FFA39E; /* Light error - red-300 */
+    --color-error-dark: #CF1322; /* Dark error - red-700 */
+
+    /* Border Colors */
+    --color-border: #E9ECEF; /* Subtle borders - gray-200 */
+    --color-border-light: #F1F3F5; /* Very light borders */
+    --color-border-dark: #DEE2E6; /* Darker borders - gray-300 */
+
+    /* Shadow Colors */
+    --shadow-soft: 0 4px 20px rgba(74, 144, 164, 0.08); /* Soft organic shadows */
+    --shadow-medium: 0 6px 24px rgba(74, 144, 164, 0.10); /* Medium depth */
+    --shadow-deep: 0 8px 32px rgba(74, 144, 164, 0.12); /* Deep shadows for CTAs */
+    --shadow-hover: 0 12px 40px rgba(74, 144, 164, 0.15); /* Hover state shadow */
+  }
+
+  body {
+    @apply font-body text-text-primary bg-background antialiased;
+    font-feature-settings: 'kern' 1, 'liga' 1;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-headline font-semibold;
+  }
+
+  h1 {
+    @apply text-4xl md:text-5xl lg:text-6xl leading-tight;
+  }
+
+  h2 {
+    @apply text-3xl md:text-4xl lg:text-5xl leading-tight;
+  }
+
+  h3 {
+    @apply text-2xl md:text-3xl lg:text-4xl leading-snug;
+  }
+
+  h4 {
+    @apply text-xl md:text-2xl lg:text-3xl leading-snug;
+  }
+
+  h5 {
+    @apply text-lg md:text-xl lg:text-2xl leading-normal;
+  }
+
+  h6 {
+    @apply text-base md:text-lg lg:text-xl leading-normal;
+  }
+
+  p {
+    @apply text-base leading-relaxed;
+  }
+
+  a {
+    @apply transition-colors duration-300 ease-out;
+  }
+
+  button {
+    @apply transition-all duration-300 ease-out;
+  }
+}
+
+@layer components {
+  /* Button Components */
+  .btn-primary {
+    @apply bg-primary text-text-inverse font-cta font-bold px-6 py-3 rounded-lg shadow-deep hover:shadow-hover hover:bg-primary-600 active:bg-primary-700 transition-all duration-300 ease-out;
+  }
+
+  .btn-secondary {
+    @apply bg-secondary text-text-inverse font-cta font-bold px-6 py-3 rounded-lg shadow-soft hover:shadow-medium hover:bg-secondary-600 active:bg-secondary-700 transition-all duration-300 ease-out;
+  }
+
+  .btn-accent {
+    @apply bg-accent text-text-inverse font-cta font-bold px-6 py-3 rounded-lg shadow-soft hover:shadow-medium hover:bg-accent-600 active:bg-accent-700 transition-all duration-300 ease-out;
+  }
+
+  .btn-outline {
+    @apply border-2 border-primary text-primary font-cta font-bold px-6 py-3 rounded-lg hover:bg-primary hover:text-text-inverse transition-all duration-300 ease-out;
+  }
+
+  /* Card Components */
+  .card {
+    @apply bg-background rounded-xl shadow-soft p-6 transition-shadow duration-300 ease-out hover:shadow-medium;
+  }
+
+  .card-surface {
+    @apply bg-surface rounded-xl shadow-soft p-6 transition-shadow duration-300 ease-out hover:shadow-medium;
+  }
+
+  /* Form Components */
+  .form-input {
+    @apply w-full px-4 py-3 border border-border rounded-lg bg-background text-text-primary placeholder-text-tertiary focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all duration-300 ease-out;
+  }
+
+  .form-label {
+    @apply block text-sm font-medium text-text-primary mb-2;
+  }
+
+  .form-error {
+    @apply text-error text-sm mt-1;
+  }
+
+  /* Container Components */
+  .container-custom {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  /* Section Components */
+  .section-padding {
+    @apply py-12 md:py-16 lg:py-20;
+  }
+
+  /* Text Components */
+  .text-accent-style {
+    @apply font-accent italic;
+  }
+
+  /* Animation Classes */
+  .fade-in {
+    animation: fadeIn 400ms ease-out;
+  }
+
+  .slide-up {
+    animation: slideUp 400ms ease-out;
+  }
+
+  .stagger-delay-1 {
+    animation-delay: 100ms;
+  }
+
+  .stagger-delay-2 {
+    animation-delay: 200ms;
+  }
+
+  .stagger-delay-3 {
+    animation-delay: 300ms;
+  }
+}
+
+@layer utilities {
+  /* Shadow Utilities */
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+
+  .shadow-medium {
+    box-shadow: var(--shadow-medium);
+  }
+
+  .shadow-deep {
+    box-shadow: var(--shadow-deep);
+  }
+
+  .shadow-hover {
+    box-shadow: var(--shadow-hover);
+  }
+
+  /* Transition Utilities */
+  .transition-micro {
+    transition: all 300ms ease-out;
+  }
+
+  .transition-content {
+    transition: all 400ms ease-out;
+  }
+}
+
+/* Keyframe Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Selection Styling */
+::selection {
+  background-color: var(--color-primary-200);
+  color: var(--color-text-primary);
+}
+
+::-moz-selection {
+  background-color: var(--color-primary-200);
+  color: var(--color-text-primary);
+}

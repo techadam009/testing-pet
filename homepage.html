@@ -1,0 +1,1111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Happy Paws Pet Care - Professional pet care services with love and expertise. Your pets are our family too.">
+    <title>Happy Paws Pet Care - Professional Pet Care Services</title>
+    <link rel="stylesheet" href="../css/main.css">
+  
+  <script type="module" async src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fhappypaws5215back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.12"></script>
+  <script type="module" defer src="https://static.rocket.new/rocket-shot.js?v=0.0.2"></script>
+  </head>
+<body class="bg-background">
+    <!-- Sticky Header Navigation -->
+    <header class="sticky top-0 z-50 bg-background/95 backdrop-blur-sm shadow-soft">
+        <nav class="container-custom">
+            <div class="flex items-center justify-between py-4">
+                <!-- Logo -->
+                <a href="homepage.html" class="flex items-center gap-3 group">
+                    <svg class="w-12 h-12 transition-transform duration-300 group-hover:scale-110" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="24" cy="24" r="22" fill="#4A90A4" opacity="0.1"/>
+                        <path d="M24 12C19.5817 12 16 15.5817 16 20C16 22.4183 17.0583 24.5917 18.7333 26.0667L24 31.3333L29.2667 26.0667C30.9417 24.5917 32 22.4183 32 20C32 15.5817 28.4183 12 24 12Z" fill="#4A90A4"/>
+                        <ellipse cx="24" cy="19.5" rx="3" ry="3.5" fill="white"/>
+                        <path d="M18 28C18 28 19.5 32 24 32C28.5 32 30 28 30 28" stroke="#7BB3A0" stroke-width="2" stroke-linecap="round"/>
+                        <circle cx="20" cy="18" r="1.5" fill="#F4A261"/>
+                        <circle cx="28" cy="18" r="1.5" fill="#F4A261"/>
+                    </svg>
+                    <div>
+                        <h1 class="font-headline text-2xl font-semibold text-primary">Happy Paws</h1>
+                        <p class="text-xs text-text-secondary font-body">Pet Care</p>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="homepage.html" class="text-text-primary hover:text-primary font-medium transition-colors">Home</a>
+                    <a href="about_us.html" class="text-text-secondary hover:text-primary font-medium transition-colors">About Us</a>
+                    <a href="homepage.html#services" class="text-text-secondary hover:text-primary font-medium transition-colors">Services</a>
+                    <a href="contact.html" class="text-text-secondary hover:text-primary font-medium transition-colors">Contact</a>
+                </div>
+
+                <!-- CTA Buttons -->
+                <div class="flex items-center gap-4">
+                    <button onclick="document.getElementById('emergencyModal').classList.remove('hidden')" class="hidden sm:flex items-center gap-2 px-4 py-2 text-error border-2 border-error rounded-lg hover:bg-error hover:text-white transition-all duration-300 font-cta font-bold">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/>
+                        </svg>
+                        <span class="hidden lg:inline">Emergency</span>
+                    </button>
+                    <button onclick="document.getElementById('bookingModal').classList.remove('hidden')" class="btn-primary">
+                        Book Now
+                    </button>
+                    <!-- Mobile Menu Toggle -->
+                    <button id="mobileMenuBtn" class="md:hidden p-2 text-text-primary hover:text-primary transition-colors">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Navigation -->
+            <div id="mobileMenu" class="hidden md:hidden pb-4 border-t border-border mt-4 pt-4">
+                <div class="flex flex-col gap-4">
+                    <a href="homepage.html" class="text-text-primary hover:text-primary font-medium transition-colors">Home</a>
+                    <a href="about_us.html" class="text-text-secondary hover:text-primary font-medium transition-colors">About Us</a>
+                    <a href="homepage.html#services" class="text-text-secondary hover:text-primary font-medium transition-colors">Services</a>
+                    <a href="contact.html" class="text-text-secondary hover:text-primary font-medium transition-colors">Contact</a>
+                    <button onclick="document.getElementById('emergencyModal').classList.remove('hidden')" class="flex items-center gap-2 px-4 py-2 text-error border-2 border-error rounded-lg hover:bg-error hover:text-white transition-all duration-300 font-cta font-bold justify-center">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/>
+                        </svg>
+                        Emergency Contact
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section with Rotating Testimonials -->
+    <section class="relative overflow-hidden bg-gradient-to-br from-primary-50 via-background to-secondary-50">
+        <div class="container-custom section-padding">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <!-- Hero Content -->
+                <div class="space-y-6 fade-in">
+                    <div class="inline-flex items-center gap-2 px-4 py-2 bg-accent-50 rounded-full">
+                        <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                        <span class="text-sm font-cta font-bold text-accent-700">Trusted by 2,500+ Pet Parents</span>
+                    </div>
+                    
+                    <h1 class="font-headline text-5xl lg:text-6xl text-text-primary leading-tight">
+                        Your Pets Are <span class="text-primary">Our Family</span> Too
+                    </h1>
+                    
+                    <p class="text-lg text-text-secondary leading-relaxed">
+                        Professional pet care with personal love. Experience peace of mind knowing your beloved companions are in expert, caring hands. We treat every pet as if they were our own.
+                    </p>
+
+                    <!-- Hero CTAs -->
+                    <div class="flex flex-wrap gap-4 pt-4">
+                        <button onclick="document.getElementById('bookingModal').classList.remove('hidden')" class="btn-primary text-lg px-8 py-4">
+                            Schedule Care Today
+                        </button>
+                        <a href="about_us.html" class="btn-outline text-lg px-8 py-4">
+                            Meet Our Team
+                        </a>
+                    </div>
+
+                    <!-- Trust Indicators -->
+                    <div class="flex flex-wrap items-center gap-6 pt-6 border-t border-border">
+                        <div class="flex items-center gap-2">
+                            <svg class="w-6 h-6 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-sm font-medium text-text-secondary">Licensed & Insured</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <svg class="w-6 h-6 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-sm font-medium text-text-secondary">24/7 Emergency Care</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <svg class="w-6 h-6 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-sm font-medium text-text-secondary">Certified Professionals</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Image with Rotating Testimonials -->
+                <div class="relative">
+                    <div class="relative rounded-3xl overflow-hidden shadow-deep">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1a116b5f1-1766551505990.png" 
+                             alt="Happy dog being cared for by professional pet care specialist at Happy Paws facility" 
+                             class="w-full h-[500px] object-cover"
+                             loading="eager"
+                             onerror="this.src='https://images.unsplash.com/photo-1548199973-03cce0bbc87b?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;">
+                        
+                        <!-- Floating Testimonial Card -->
+                        <div id="testimonialCard" class="absolute bottom-6 left-6 right-6 bg-background/95 backdrop-blur-sm rounded-xl p-6 shadow-hover">
+                            <div class="flex items-start gap-4">
+                                <img id="testimonialImage" src="https://images.unsplash.com/photo-1626913518213-21bedcbe32d9" 
+                                     alt="Portrait of satisfied pet parent Sarah Mitchell" 
+                                     class="w-14 h-14 rounded-full object-cover"
+                                     onerror="this.src='https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=200&auto=format&fit=crop'; this.onerror=null;">
+                                <div class="flex-1">
+                                    <div class="flex items-center gap-1 mb-2">
+                                        <svg class="w-4 h-4 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                        </svg>
+                                        <svg class="w-4 h-4 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                        </svg>
+                                        <svg class="w-4 h-4 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                        </svg>
+                                        <svg class="w-4 h-4 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                        </svg>
+                                        <svg class="w-4 h-4 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                        </svg>
+                                    </div>
+                                    <p id="testimonialText" class="text-sm text-text-primary mb-2 leading-relaxed">
+                                        "Happy Paws transformed my anxious rescue dog into a confident, happy pup. The care and attention they provide is unmatched!"
+                                    </p>
+                                    <p id="testimonialAuthor" class="text-xs font-medium text-text-secondary">
+                                        Sarah Mitchell, Golden Retriever Mom
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Decorative Elements -->
+                    <div class="absolute -top-6 -right-6 w-24 h-24 bg-accent rounded-full opacity-20 blur-2xl"></div>
+                    <div class="absolute -bottom-6 -left-6 w-32 h-32 bg-secondary rounded-full opacity-20 blur-2xl"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Badge Carousel -->
+    <section class="bg-surface py-12">
+        <div class="container-custom">
+            <div class="flex flex-wrap items-center justify-center gap-8 lg:gap-16">
+                <div class="flex items-center gap-3 opacity-75 hover:opacity-100 transition-opacity">
+                    <svg class="w-12 h-12 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                    </svg>
+                    <div>
+                        <p class="font-cta font-bold text-text-primary">Licensed & Bonded</p>
+                        <p class="text-xs text-text-secondary">NY State Certified</p>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-3 opacity-75 hover:opacity-100 transition-opacity">
+                    <svg class="w-12 h-12 text-secondary" fill="currentColor" viewBox="0 0 20 20">
+                        <path d="M9 2a1 1 0 000 2h2a1 1 0 100-2H9z"/>
+                        <path fill-rule="evenodd" d="M4 5a2 2 0 012-2 3 3 0 003 3h2a3 3 0 003-3 2 2 0 012 2v11a2 2 0 01-2 2H6a2 2 0 01-2-2V5zm9.707 5.707a1 1 0 00-1.414-1.414L9 12.586l-1.293-1.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                    </svg>
+                    <div>
+                        <p class="font-cta font-bold text-text-primary">Fully Insured</p>
+                        <p class="text-xs text-text-secondary">$2M Coverage</p>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-3 opacity-75 hover:opacity-100 transition-opacity">
+                    <svg class="w-12 h-12 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                        <path d="M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 01.356-.257l4-1.714a1 1 0 11.788 1.838L7.667 9.088l1.94.831a1 1 0 00.787 0l7-3a1 1 0 000-1.838l-7-3zM3.31 9.397L5 10.12v4.102a8.969 8.969 0 00-1.05-.174 1 1 0 01-.89-.89 11.115 11.115 0 01.25-3.762zM9.3 16.573A9.026 9.026 0 007 14.935v-3.957l1.818.78a3 3 0 002.364 0l5.508-2.361a11.026 11.026 0 01.25 3.762 1 1 0 01-.89.89 8.968 8.968 0 00-5.35 2.524 1 1 0 01-1.4 0zM6 18a1 1 0 001-1v-2.065a8.935 8.935 0 00-2-.712V17a1 1 0 001 1z"/>
+                    </svg>
+                    <div>
+                        <p class="font-cta font-bold text-text-primary">Certified Team</p>
+                        <p class="text-xs text-text-secondary">Pet First Aid Trained</p>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-3 opacity-75 hover:opacity-100 transition-opacity">
+                    <svg class="w-12 h-12 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"/>
+                    </svg>
+                    <div>
+                        <p class="font-cta font-bold text-text-primary">24/7 Available</p>
+                        <p class="text-xs text-text-secondary">Emergency Support</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section with Preview Cards -->
+    <section id="services" class="section-padding bg-background">
+        <div class="container-custom">
+            <!-- Section Header -->
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="font-headline text-4xl lg:text-5xl text-text-primary mb-4">
+                    Premium Pet Care <span class="text-primary">Services</span>
+                </h2>
+                <p class="text-lg text-text-secondary">
+                    Comprehensive care solutions tailored to your pet's unique needs. Every service includes photo updates and peace of mind.
+                </p>
+            </div>
+
+            <!-- Service Cards Grid -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service Card 1: Dog Boarding -->
+                <div class="group card hover:shadow-hover transition-all duration-300">
+                    <div class="relative overflow-hidden rounded-xl mb-6">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1ae20da79-1765563836802.png" 
+                             alt="Comfortable dog boarding facility with cozy beds and play areas at Happy Paws" 
+                             class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110"
+                             loading="lazy"
+                             onerror="this.src='https://images.unsplash.com/photo-1587300003388-59208cc962cb?q=80&w=800&auto=format&fit=crop'; this.onerror=null;">
+                        <div class="absolute top-4 right-4 bg-accent text-white px-3 py-1 rounded-full text-sm font-cta font-bold">
+                            From $45/night
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3 mb-4">
+                        <div class="p-3 bg-primary-50 rounded-lg">
+                            <svg class="w-6 h-6 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z"/>
+                            </svg>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="font-headline text-2xl text-text-primary mb-2">Dog Boarding</h3>
+                            <p class="text-text-secondary mb-4">
+                                Luxury overnight stays with spacious suites, playtime, and personalized attention. Your dog's home away from home.
+                            </p>
+                            <ul class="space-y-2 mb-6">
+                                <li class="flex items-center gap-2 text-sm text-text-secondary">
+                                    <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                    </svg>
+                                    Climate-controlled suites
+                                </li>
+                                <li class="flex items-center gap-2 text-sm text-text-secondary">
+                                    <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                    </svg>
+                                    Daily photo updates
+                                </li>
+                                <li class="flex items-center gap-2 text-sm text-text-secondary">
+                                    <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                    </svg>
+                                    Group play sessions
+                                </li>
+                            </ul>
+                            <button onclick="document.getElementById('bookingModal').classList.remove('hidden')" class="w-full btn-primary">
+                                Book Boarding
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service Card 2: Dog Daycare -->
+                <div class="group card hover:shadow-hover transition-all duration-300">
+                    <div class="relative overflow-hidden rounded-xl mb-6">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1ae20da79-1765563836802.png" 
+                             alt="Dogs playing together in supervised daycare environment at Happy Paws facility" 
+                             class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110"
+                             loading="lazy"
+                             onerror="this.src='https://images.pexels.com/photos/1108099/pexels-photo-1108099.jpeg?auto=compress&cs=tinysrgb&w=800'; this.onerror=null;">
+                        <div class="absolute top-4 right-4 bg-accent text-white px-3 py-1 rounded-full text-sm font-cta font-bold">
+                            From $35/day
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3 mb-4">
+                        <div class="p-3 bg-secondary-50 rounded-lg">
+                            <svg class="w-6 h-6 text-secondary" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M2 10.5a1.5 1.5 0 113 0v6a1.5 1.5 0 01-3 0v-6zM6 10.333v5.43a2 2 0 001.106 1.79l.05.025A4 4 0 008.943 18h5.416a2 2 0 001.962-1.608l1.2-6A2 2 0 0015.56 8H12V4a2 2 0 00-2-2 1 1 0 00-1 1v.667a4 4 0 01-.8 2.4L6.8 7.933a4 4 0 00-.8 2.4z"/>
+                            </svg>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="font-headline text-2xl text-text-primary mb-2">Dog Daycare</h3>
+                            <p class="text-text-secondary mb-4">
+                                Supervised socialization and exercise while you work. Your pup returns home happy and tired.
+                            </p>
+                            <ul class="space-y-2 mb-6">
+                                <li class="flex items-center gap-2 text-sm text-text-secondary">
+                                    <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                    </svg>
+                                    Supervised play groups
+                                </li>
+                                <li class="flex items-center gap-2 text-sm text-text-secondary">
+                                    <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                    </svg>
+                                    Indoor & outdoor areas
+                                </li>
+                                <li class="flex items-center gap-2 text-sm text-text-secondary">
+                                    <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                    </svg>
+                                    Flexible scheduling
+                                </li>
+                            </ul>
+                            <button onclick="document.getElementById('bookingModal').classList.remove('hidden')" class="w-full btn-secondary">
+                                Book Daycare
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service Card 3: Pet Grooming -->
+                <div class="group card hover:shadow-hover transition-all duration-300">
+                    <div class="relative overflow-hidden rounded-xl mb-6">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_117368d67-1764636341845.png" 
+                             alt="Professional pet grooming service showing dog being groomed by certified specialist" 
+                             class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110"
+                             loading="lazy"
+                             onerror="this.src='https://images.unsplash.com/photo-1560807707-8cc77767d783?q=80&w=800&auto=format&fit=crop'; this.onerror=null;">
+                        <div class="absolute top-4 right-4 bg-accent text-white px-3 py-1 rounded-full text-sm font-cta font-bold">
+                            From $55
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3 mb-4">
+                        <div class="p-3 bg-accent-50 rounded-lg">
+                            <svg class="w-6 h-6 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M12.395 2.553a1 1 0 00-1.45-.385c-.345.23-.614.558-.822.88-.214.33-.403.713-.57 1.116-.334.804-.614 1.768-.84 2.734a31.365 31.365 0 00-.613 3.58 2.64 2.64 0 01-.945-1.067c-.328-.68-.398-1.534-.398-2.654A1 1 0 005.05 6.05 6.981 6.981 0 003 11a7 7 0 1011.95-4.95c-.592-.591-.98-.985-1.348-1.467-.363-.476-.724-1.063-1.207-2.03zM12.12 15.12A3 3 0 017 13s.879.5 2.5.5c0-1 .5-4 1.25-4.5.5 1 .786 1.293 1.371 1.879A2.99 2.99 0 0113 13a2.99 2.99 0 01-.879 2.121z" clip-rule="evenodd"/>
+                            </svg>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="font-headline text-2xl text-text-primary mb-2">Pet Grooming</h3>
+                            <p class="text-text-secondary mb-4">
+                                Professional grooming services that leave your pet looking and feeling their absolute best.
+                            </p>
+                            <ul class="space-y-2 mb-6">
+                                <li class="flex items-center gap-2 text-sm text-text-secondary">
+                                    <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                    </svg>
+                                    Full spa treatment
+                                </li>
+                                <li class="flex items-center gap-2 text-sm text-text-secondary">
+                                    <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                    </svg>
+                                    Breed-specific styling
+                                </li>
+                                <li class="flex items-center gap-2 text-sm text-text-secondary">
+                                    <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                    </svg>
+                                    Gentle, stress-free
+                                </li>
+                            </ul>
+                            <button onclick="document.getElementById('bookingModal').classList.remove('hidden')" class="w-full btn-accent">
+                                Book Grooming
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service Card 4: Cat Boarding -->
+                <div class="group card hover:shadow-hover transition-all duration-300">
+                    <div class="relative overflow-hidden rounded-xl mb-6">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_189569a2c-1767905737429.png" 
+                             alt="Peaceful cat boarding suite with climbing structures and cozy hideaways" 
+                             class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110"
+                             loading="lazy"
+                             onerror="this.src='https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?q=80&w=800&auto=format&fit=crop'; this.onerror=null;">
+                        <div class="absolute top-4 right-4 bg-accent text-white px-3 py-1 rounded-full text-sm font-cta font-bold">
+                            From $40/night
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3 mb-4">
+                        <div class="p-3 bg-primary-50 rounded-lg">
+                            <svg class="w-6 h-6 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z"/>
+                            </svg>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="font-headline text-2xl text-text-primary mb-2">Cat Boarding</h3>
+                            <p class="text-text-secondary mb-4">
+                                Quiet, stress-free accommodations designed specifically for feline comfort and security.
+                            </p>
+                            <ul class="space-y-2 mb-6">
+                                <li class="flex items-center gap-2 text-sm text-text-secondary">
+                                    <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                    </svg>
+                                    Private cat condos
+                                </li>
+                                <li class="flex items-center gap-2 text-sm text-text-secondary">
+                                    <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                    </svg>
+                                    Vertical climbing spaces
+                                </li>
+                                <li class="flex items-center gap-2 text-sm text-text-secondary">
+                                    <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                    </svg>
+                                    Daily playtime sessions
+                                </li>
+                            </ul>
+                            <button onclick="document.getElementById('bookingModal').classList.remove('hidden')" class="w-full btn-primary">
+                                Book Cat Boarding
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service Card 5: Pet Training -->
+                <div class="group card hover:shadow-hover transition-all duration-300">
+                    <div class="relative overflow-hidden rounded-xl mb-6">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_110ddd29f-1768170970790.png" 
+                             alt="Professional dog trainer working with attentive dog during training session" 
+                             class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110"
+                             loading="lazy"
+                             onerror="this.src='https://images.pexels.com/photos/4498185/pexels-photo-4498185.jpeg?auto=compress&cs=tinysrgb&w=800'; this.onerror=null;">
+                        <div class="absolute top-4 right-4 bg-accent text-white px-3 py-1 rounded-full text-sm font-cta font-bold">
+                            From $75/session
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3 mb-4">
+                        <div class="p-3 bg-secondary-50 rounded-lg">
+                            <svg class="w-6 h-6 text-secondary" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 01.356-.257l4-1.714a1 1 0 11.788 1.838L7.667 9.088l1.94.831a1 1 0 00.787 0l7-3a1 1 0 000-1.838l-7-3zM3.31 9.397L5 10.12v4.102a8.969 8.969 0 00-1.05-.174 1 1 0 01-.89-.89 11.115 11.115 0 01.25-3.762zM9.3 16.573A9.026 9.026 0 007 14.935v-3.957l1.818.78a3 3 0 002.364 0l5.508-2.361a11.026 11.026 0 01.25 3.762 1 1 0 01-.89.89 8.968 8.968 0 00-5.35 2.524 1 1 0 01-1.4 0zM6 18a1 1 0 001-1v-2.065a8.935 8.935 0 00-2-.712V17a1 1 0 001 1z"/>
+                            </svg>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="font-headline text-2xl text-text-primary mb-2">Pet Training</h3>
+                            <p class="text-text-secondary mb-4">
+                                Positive reinforcement training programs for puppies, adults, and behavioral modification.
+                            </p>
+                            <ul class="space-y-2 mb-6">
+                                <li class="flex items-center gap-2 text-sm text-text-secondary">
+                                    <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                    </svg>
+                                    Certified trainers
+                                </li>
+                                <li class="flex items-center gap-2 text-sm text-text-secondary">
+                                    <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                    </svg>
+                                    Custom programs
+                                </li>
+                                <li class="flex items-center gap-2 text-sm text-text-secondary">
+                                    <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                    </svg>
+                                    Progress tracking
+                                </li>
+                            </ul>
+                            <button onclick="document.getElementById('bookingModal').classList.remove('hidden')" class="w-full btn-secondary">
+                                Book Training
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service Card 6: Pet Sitting -->
+                <div class="group card hover:shadow-hover transition-all duration-300">
+                    <div class="relative overflow-hidden rounded-xl mb-6">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1fe456b71-1768405327100.png" 
+                             alt="Professional pet sitter providing in-home care and companionship to happy dog" 
+                             class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110"
+                             loading="lazy"
+                             onerror="this.src='https://images.unsplash.com/photo-1450778869180-41d0601e046e?q=80&w=800&auto=format&fit=crop'; this.onerror=null;">
+                        <div class="absolute top-4 right-4 bg-accent text-white px-3 py-1 rounded-full text-sm font-cta font-bold">
+                            From $30/visit
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3 mb-4">
+                        <div class="p-3 bg-accent-50 rounded-lg">
+                            <svg class="w-6 h-6 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" clip-rule="evenodd"/>
+                            </svg>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="font-headline text-2xl text-text-primary mb-2">Pet Sitting</h3>
+                            <p class="text-text-secondary mb-4">
+                                In-home care that keeps your pets comfortable in their familiar environment while you're away.
+                            </p>
+                            <ul class="space-y-2 mb-6">
+                                <li class="flex items-center gap-2 text-sm text-text-secondary">
+                                    <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                    </svg>
+                                    In-home visits
+                                </li>
+                                <li class="flex items-center gap-2 text-sm text-text-secondary">
+                                    <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                    </svg>
+                                    Feeding & medication
+                                </li>
+                                <li class="flex items-center gap-2 text-sm text-text-secondary">
+                                    <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                    </svg>
+                                    House security checks
+                                </li>
+                            </ul>
+                            <button onclick="document.getElementById('bookingModal').classList.remove('hidden')" class="w-full btn-accent">
+                                Book Pet Sitting
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- View All Services CTA -->
+            <div class="text-center mt-12">
+                <a href="contact.html" class="inline-flex items-center gap-2 text-primary hover:text-primary-600 font-cta font-bold transition-colors">
+                    View All Services & Pricing
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="section-padding bg-gradient-to-br from-primary-50 via-background to-secondary-50">
+        <div class="container-custom">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="font-headline text-4xl lg:text-5xl text-text-primary mb-4">
+                    Why Pet Parents <span class="text-primary">Choose Us</span>
+                </h2>
+                <p class="text-lg text-text-secondary">
+                    More than just pet care—we're your partner in providing the best life for your furry family members.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Feature 1 -->
+                <div class="text-center group">
+                    <div class="inline-flex items-center justify-center w-20 h-20 bg-primary-50 rounded-2xl mb-6 group-hover:bg-primary transition-colors duration-300">
+                        <svg class="w-10 h-10 text-primary group-hover:text-white transition-colors duration-300" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z" clip-rule="evenodd"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-headline text-xl text-text-primary mb-3">Genuine Love</h3>
+                    <p class="text-text-secondary">
+                        We treat every pet as our own family member with unconditional love and attention.
+                    </p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="text-center group">
+                    <div class="inline-flex items-center justify-center w-20 h-20 bg-secondary-50 rounded-2xl mb-6 group-hover:bg-secondary transition-colors duration-300">
+                        <svg class="w-10 h-10 text-secondary group-hover:text-white transition-colors duration-300" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 01.356-.257l4-1.714a1 1 0 11.788 1.838L7.667 9.088l1.94.831a1 1 0 00.787 0l7-3a1 1 0 000-1.838l-7-3zM3.31 9.397L5 10.12v4.102a8.969 8.969 0 00-1.05-.174 1 1 0 01-.89-.89 11.115 11.115 0 01.25-3.762zM9.3 16.573A9.026 9.026 0 007 14.935v-3.957l1.818.78a3 3 0 002.364 0l5.508-2.361a11.026 11.026 0 01.25 3.762 1 1 0 01-.89.89 8.968 8.968 0 00-5.35 2.524 1 1 0 01-1.4 0zM6 18a1 1 0 001-1v-2.065a8.935 8.935 0 00-2-.712V17a1 1 0 001 1z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-headline text-xl text-text-primary mb-3">Expert Care</h3>
+                    <p class="text-text-secondary">
+                        Certified professionals with years of experience in animal care and behavior.
+                    </p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="text-center group">
+                    <div class="inline-flex items-center justify-center w-20 h-20 bg-accent-50 rounded-2xl mb-6 group-hover:bg-accent transition-colors duration-300">
+                        <svg class="w-10 h-10 text-accent group-hover:text-white transition-colors duration-300" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-headline text-xl text-text-primary mb-3">24/7 Support</h3>
+                    <p class="text-text-secondary">
+                        Round-the-clock emergency support and regular photo updates for peace of mind.
+                    </p>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="text-center group">
+                    <div class="inline-flex items-center justify-center w-20 h-20 bg-primary-50 rounded-2xl mb-6 group-hover:bg-primary transition-colors duration-300">
+                        <svg class="w-10 h-10 text-primary group-hover:text-white transition-colors duration-300" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-headline text-xl text-text-primary mb-3">Safe Facilities</h3>
+                    <p class="text-text-secondary">
+                        State-of-the-art, climate-controlled facilities with comprehensive safety protocols.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section-padding bg-background">
+        <div class="container-custom">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="font-headline text-4xl lg:text-5xl text-text-primary mb-4">
+                    Happy Pets, <span class="text-primary">Happy Parents</span>
+                </h2>
+                <p class="text-lg text-text-secondary">
+                    Don't just take our word for it—hear from the families who trust us with their beloved companions.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="card-surface">
+                    <div class="flex items-center gap-4 mb-4">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_118884730-1767228278622.png" 
+                             alt="Portrait of Sarah Mitchell, satisfied Happy Paws customer" 
+                             class="w-16 h-16 rounded-full object-cover"
+                             loading="lazy"
+                             onerror="this.src='https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=200&auto=format&fit=crop'; this.onerror=null;">
+                        <div>
+                            <h4 class="font-cta font-bold text-text-primary">Sarah Mitchell</h4>
+                            <p class="text-sm text-text-secondary">Golden Retriever Mom</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-1 mb-3">
+                        <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                    </div>
+                    <p class="text-text-secondary leading-relaxed">
+                        "Happy Paws transformed my anxious rescue dog into a confident, happy pup. The care and attention they provide is unmatched. I never worry when Max is with them!"
+                    </p>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="card-surface">
+                    <div class="flex items-center gap-4 mb-4">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_13bffc29e-1763294481331.png" 
+                             alt="Portrait of Michael Chen, satisfied Happy Paws customer" 
+                             class="w-16 h-16 rounded-full object-cover"
+                             loading="lazy"
+                             onerror="this.src='https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=200&auto=format&fit=crop'; this.onerror=null;">
+                        <div>
+                            <h4 class="font-cta font-bold text-text-primary">Michael Chen</h4>
+                            <p class="text-sm text-text-secondary">Labrador Dad</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-1 mb-3">
+                        <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                    </div>
+                    <p class="text-text-secondary leading-relaxed">
+                        "The daily photo updates are a lifesaver! I travel for work and seeing Bella happy and playing gives me such peace of mind. The staff truly cares about every pet."
+                    </p>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="card-surface">
+                    <div class="flex items-center gap-4 mb-4">
+                        <img src="https://images.unsplash.com/photo-1711851569581-26eadb622962" 
+                             alt="Portrait of Emily Rodriguez, satisfied Happy Paws customer" 
+                             class="w-16 h-16 rounded-full object-cover"
+                             loading="lazy"
+                             onerror="this.src='https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?q=80&w=200&auto=format&fit=crop'; this.onerror=null;">
+                        <div>
+                            <h4 class="font-cta font-bold text-text-primary">Emily Rodriguez</h4>
+                            <p class="text-sm text-text-secondary">Cat Parent</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-1 mb-3">
+                        <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                    </div>
+                    <p class="text-text-secondary leading-relaxed">
+                        "My shy cat Luna actually looks forward to her stays now! The private cat condos and gentle handling made all the difference. Highly recommend for anxious pets."
+                    </p>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="about_us.html" class="inline-flex items-center gap-2 text-primary hover:text-primary-600 font-cta font-bold transition-colors">
+                    Read More Success Stories
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section-padding bg-gradient-to-br from-primary to-primary-600 text-white">
+        <div class="container-custom">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="font-headline text-4xl lg:text-5xl mb-6">
+                    Ready to Give Your Pet the Best Care?
+                </h2>
+                <p class="text-xl mb-8 opacity-90">
+                    Join thousands of happy pet parents who trust Happy Paws with their beloved companions. Book your first visit today and experience the difference.
+                </p>
+                <div class="flex flex-wrap justify-center gap-4">
+                    <button onclick="document.getElementById('bookingModal').classList.remove('hidden')" class="bg-white text-primary font-cta font-bold px-8 py-4 rounded-lg shadow-deep hover:shadow-hover transition-all duration-300 text-lg">
+                        Schedule a Visit
+                    </button>
+                    <a href="contact.html" class="bg-transparent border-2 border-white text-white font-cta font-bold px-8 py-4 rounded-lg hover:bg-white hover:text-primary transition-all duration-300 text-lg">
+                        Contact Us
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-text-primary text-white section-padding">
+        <div class="container-custom">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                <!-- Company Info -->
+                <div>
+                    <div class="flex items-center gap-3 mb-6">
+                        <svg class="w-10 h-10" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="24" cy="24" r="22" fill="white" opacity="0.1"/>
+                            <path d="M24 12C19.5817 12 16 15.5817 16 20C16 22.4183 17.0583 24.5917 18.7333 26.0667L24 31.3333L29.2667 26.0667C30.9417 24.5917 32 22.4183 32 20C32 15.5817 28.4183 12 24 12Z" fill="white"/>
+                            <ellipse cx="24" cy="19.5" rx="3" ry="3.5" fill="#4A90A4"/>
+                            <path d="M18 28C18 28 19.5 32 24 32C28.5 32 30 28 30 28" stroke="#7BB3A0" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                        <div>
+                            <h3 class="font-headline text-xl font-semibold">Happy Paws</h3>
+                            <p class="text-sm opacity-75">Pet Care</p>
+                        </div>
+                    </div>
+                    <p class="text-sm opacity-75 leading-relaxed mb-4">
+                        Professional pet care with personal love. Your pets are our family too.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="javascript:void(0)" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-white/20 transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-white/20 transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-white/20 transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="font-cta font-bold text-lg mb-6">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="homepage.html" class="text-sm opacity-75 hover:opacity-100 transition-opacity">Home</a></li>
+                        <li><a href="about_us.html" class="text-sm opacity-75 hover:opacity-100 transition-opacity">About Us</a></li>
+                        <li><a href="homepage.html#services" class="text-sm opacity-75 hover:opacity-100 transition-opacity">Services</a></li>
+                        <li><a href="contact.html" class="text-sm opacity-75 hover:opacity-100 transition-opacity">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div>
+                    <h4 class="font-cta font-bold text-lg mb-6">Our Services</h4>
+                    <ul class="space-y-3">
+                        <li><a href="homepage.html#services" class="text-sm opacity-75 hover:opacity-100 transition-opacity">Dog Boarding</a></li>
+                        <li><a href="homepage.html#services" class="text-sm opacity-75 hover:opacity-100 transition-opacity">Dog Daycare</a></li>
+                        <li><a href="homepage.html#services" class="text-sm opacity-75 hover:opacity-100 transition-opacity">Pet Grooming</a></li>
+                        <li><a href="homepage.html#services" class="text-sm opacity-75 hover:opacity-100 transition-opacity">Cat Boarding</a></li>
+                        <li><a href="homepage.html#services" class="text-sm opacity-75 hover:opacity-100 transition-opacity">Pet Training</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="font-cta font-bold text-lg mb-6">Contact Us</h4>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3">
+                            <svg class="w-5 h-5 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-sm opacity-75">123 Pet Care Lane<br>New York, NY 10001</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <svg class="w-5 h-5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
+                            </svg>
+                            <span class="text-sm opacity-75">(555) 123-4567</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <svg class="w-5 h-5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/>
+                                <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/>
+                            </svg>
+                            <span class="text-sm opacity-75">care@happypaws.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Bottom Footer -->
+            <div class="border-t border-white/10 pt-8">
+                <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+                    <p class="text-sm opacity-75">© 2026 Happy Paws Pet Care. All Rights Reserved.</p>
+                    <div class="flex gap-6">
+                        <a href="privacy_policy.html" class="text-sm opacity-75 hover:opacity-100 transition-opacity">Privacy Policy</a>
+                        <a href="terms_and_conditions.html" class="text-sm opacity-75 hover:opacity-100 transition-opacity">Terms & Conditions</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Emergency Contact Modal -->
+    <div id="emergencyModal" class="hidden fixed inset-0 z-50 overflow-y-auto">
+        <div class="flex items-center justify-center min-h-screen px-4 pt-4 pb-20 text-center sm:block sm:p-0">
+            <div class="fixed inset-0 transition-opacity bg-text-primary/75 backdrop-blur-sm" onclick="document.getElementById('emergencyModal').classList.add('hidden')"></div>
+            
+            <div class="inline-block align-bottom bg-background rounded-2xl text-left overflow-hidden shadow-hover transform transition-all sm:my-8 sm:align-middle sm:max-w-lg sm:w-full">
+                <div class="bg-error px-6 py-4">
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center gap-3">
+                            <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/>
+                            </svg>
+                            <h3 class="font-headline text-2xl text-white font-semibold">Emergency Contact</h3>
+                        </div>
+                        <button onclick="document.getElementById('emergencyModal').classList.add('hidden')" class="text-white hover:text-error-light transition-colors">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="px-6 py-8">
+                    <p class="text-text-secondary mb-6">
+                        If your pet is experiencing a medical emergency, please contact us immediately or visit the nearest emergency veterinary clinic.
+                    </p>
+                    
+                    <div class="space-y-4">
+                        <a href="tel:5551234567" class="flex items-center gap-4 p-4 bg-surface rounded-xl hover:shadow-medium transition-all">
+                            <div class="p-3 bg-error-light rounded-lg">
+                                <svg class="w-6 h-6 text-error" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="font-cta font-bold text-text-primary">24/7 Emergency Line</p>
+                                <p class="text-sm text-text-secondary">(555) 123-4567</p>
+                            </div>
+                        </a>
+                        
+                        <a href="mailto:emergency@happypaws.com" class="flex items-center gap-4 p-4 bg-surface rounded-xl hover:shadow-medium transition-all">
+                            <div class="p-3 bg-warning-light rounded-lg">
+                                <svg class="w-6 h-6 text-warning" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/>
+                                    <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="font-cta font-bold text-text-primary">Emergency Email</p>
+                                <p class="text-sm text-text-secondary">emergency@happypaws.com</p>
+                            </div>
+                        </a>
+                    </div>
+                    
+                    <div class="mt-6 p-4 bg-primary-50 rounded-xl">
+                        <p class="text-sm text-text-secondary">
+                            <strong class="text-text-primary">Emergency Hours:</strong> We're available 24/7 for all pet emergencies. Your pet's safety is our top priority.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Booking Modal -->
+    <div id="bookingModal" class="hidden fixed inset-0 z-50 overflow-y-auto">
+        <div class="flex items-center justify-center min-h-screen px-4 pt-4 pb-20 text-center sm:block sm:p-0">
+            <div class="fixed inset-0 transition-opacity bg-text-primary/75 backdrop-blur-sm" onclick="document.getElementById('bookingModal').classList.add('hidden')"></div>
+            
+            <div class="inline-block align-bottom bg-background rounded-2xl text-left overflow-hidden shadow-hover transform transition-all sm:my-8 sm:align-middle sm:max-w-2xl sm:w-full">
+                <div class="bg-primary px-6 py-4">
+                    <div class="flex items-center justify-between">
+                        <h3 class="font-headline text-2xl text-white font-semibold">Book Your Pet's Care</h3>
+                        <button onclick="document.getElementById('bookingModal').classList.add('hidden')" class="text-white hover:text-primary-100 transition-colors">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                
+                <form class="px-6 py-8 space-y-6">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="form-label">Your Name *</label>
+                            <input type="text" class="form-input" placeholder="John Doe" required>
+                        </div>
+                        <div>
+                            <label class="form-label">Email Address *</label>
+                            <input type="email" class="form-input" placeholder="john@example.com" required>
+                        </div>
+                    </div>
+                    
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="form-label">Phone Number *</label>
+                            <input type="tel" class="form-input" placeholder="(555) 123-4567" required>
+                        </div>
+                        <div>
+                            <label class="form-label">Pet Name *</label>
+                            <input type="text" class="form-input" placeholder="Max" required>
+                        </div>
+                    </div>
+                    
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="form-label">Pet Type *</label>
+                            <select class="form-input" required>
+                                <option value="">Select pet type</option>
+                                <option value="dog">Dog</option>
+                                <option value="cat">Cat</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="form-label">Service Needed *</label>
+                            <select class="form-input" required>
+                                <option value="">Select service</option>
+                                <option value="boarding">Dog Boarding</option>
+                                <option value="daycare">Dog Daycare</option>
+                                <option value="grooming">Pet Grooming</option>
+                                <option value="cat-boarding">Cat Boarding</option>
+                                <option value="training">Pet Training</option>
+                                <option value="sitting">Pet Sitting</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="form-label">Start Date *</label>
+                            <input type="date" class="form-input" required>
+                        </div>
+                        <div>
+                            <label class="form-label">End Date</label>
+                            <input type="date" class="form-input">
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <label class="form-label">Special Requirements or Notes</label>
+                        <textarea class="form-input" rows="4" placeholder="Any special needs, medications, or behavioral notes..."></textarea>
+                    </div>
+                    
+                    <div class="flex gap-4">
+                        <button type="submit" class="flex-1 btn-primary">
+                            Submit Booking Request
+                        </button>
+                        <button type="button" onclick="document.getElementById('bookingModal').classList.add('hidden')" class="flex-1 btn-outline">
+                            Cancel
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobileMenuBtn').addEventListener('click', function() {
+            document.getElementById('mobileMenu').classList.toggle('hidden');
+        });
+
+        // Rotating testimonials
+        const testimonials = [
+            {
+                image: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=200&auto=format&fit=crop',
+                text: '"Happy Paws transformed my anxious rescue dog into a confident, happy pup. The care and attention they provide is unmatched!"',
+                author: 'Sarah Mitchell, Golden Retriever Mom',
+                fallback: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=200&auto=format&fit=crop'
+            },
+            {
+                image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=200&auto=format&fit=crop',
+                text: '"The daily photo updates are a lifesaver! I travel for work and seeing Bella happy and playing gives me such peace of mind."',
+                author: 'Michael Chen, Labrador Dad',
+                fallback: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=200&auto=format&fit=crop'
+            },
+            {
+                image: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=200&auto=format&fit=crop',
+                text: '"My shy cat Luna actually looks forward to her stays now! The private cat condos and gentle handling made all the difference."',
+                author: 'Emily Rodriguez, Cat Parent',
+                fallback: 'https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?q=80&w=200&auto=format&fit=crop'
+            }
+        ];
+
+        let currentTestimonial = 0;
+
+        function rotateTestimonial() {
+            currentTestimonial = (currentTestimonial + 1) % testimonials.length;
+            const testimonial = testimonials[currentTestimonial];
+            
+            const card = document.getElementById('testimonialCard');
+            card.style.opacity = '0';
+            
+            setTimeout(() => {
+                const img = document.getElementById('testimonialImage');
+                img.src = testimonial.image;
+                img.onerror = function() {
+                    this.src = testimonial.fallback;
+                    this.onerror = null;
+                };
+                document.getElementById('testimonialText').textContent = testimonial.text;
+                document.getElementById('testimonialAuthor').textContent = testimonial.author;
+                card.style.opacity = '1';
+            }, 300);
+        }
+
+        setInterval(rotateTestimonial, 5000);
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>

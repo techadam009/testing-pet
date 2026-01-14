@@ -1,0 +1,924 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Happy Paws Pet Care - 24/7 emergency support, appointment scheduling, and consultation requests. We're here for you and your pets.">
+    <title>Contact Us - Happy Paws Pet Care | 24/7 Emergency Support</title>
+    <link rel="stylesheet" href="../css/main.css">
+  
+  <script type="module" async src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fhappypaws5215back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.12"></script>
+  <script type="module" defer src="https://static.rocket.new/rocket-shot.js?v=0.0.2"></script>
+  </head>
+<body class="bg-background">
+    <!-- Sticky Header Navigation -->
+    <header class="sticky top-0 z-50 bg-background/95 backdrop-blur-sm shadow-soft">
+        <nav class="container-custom">
+            <div class="flex items-center justify-between py-4">
+                <!-- Logo -->
+                <a href="homepage.html" class="flex items-center gap-3 group">
+                    <svg class="w-12 h-12 transition-transform duration-300 group-hover:scale-110" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="24" cy="24" r="22" fill="#4A90A4" opacity="0.1"/>
+                        <path d="M24 12C19.5817 12 16 15.5817 16 20C16 22.4183 17.0583 24.5917 18.7333 26.0667L24 31.3333L29.2667 26.0667C30.9417 24.5917 32 22.4183 32 20C32 15.5817 28.4183 12 24 12Z" fill="#4A90A4"/>
+                        <ellipse cx="24" cy="19.5" rx="3" ry="3.5" fill="white"/>
+                        <path d="M18 28C18 28 19.5 32 24 32C28.5 32 30 28 30 28" stroke="#7BB3A0" stroke-width="2" stroke-linecap="round"/>
+                        <circle cx="20" cy="18" r="1.5" fill="#F4A261"/>
+                        <circle cx="28" cy="18" r="1.5" fill="#F4A261"/>
+                    </svg>
+                    <div>
+                        <h1 class="font-headline text-2xl font-semibold text-primary">Happy Paws</h1>
+                        <p class="text-xs text-text-secondary font-body">Pet Care</p>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="homepage.html" class="text-text-secondary hover:text-primary font-medium transition-colors">Home</a>
+                    <a href="about_us.html" class="text-text-secondary hover:text-primary font-medium transition-colors">About Us</a>
+                    <a href="homepage.html#services" class="text-text-secondary hover:text-primary font-medium transition-colors">Services</a>
+                    <a href="contact.html" class="text-text-primary hover:text-primary font-medium transition-colors">Contact</a>
+                </div>
+
+                <!-- Emergency CTA -->
+                <div class="flex items-center gap-4">
+                    <a href="tel:5551234567" class="hidden sm:flex items-center gap-2 px-4 py-2 text-error border-2 border-error rounded-lg hover:bg-error hover:text-white transition-all duration-300 font-cta font-bold">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/>
+                        </svg>
+                        <span class="hidden lg:inline">Emergency: (555) 123-4567</span>
+                        <span class="lg:hidden">Emergency</span>
+                    </a>
+                    <!-- Mobile Menu Toggle -->
+                    <button id="mobileMenuBtn" class="md:hidden p-2 text-text-primary hover:text-primary transition-colors">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Navigation -->
+            <div id="mobileMenu" class="hidden md:hidden pb-4 border-t border-border mt-4 pt-4">
+                <div class="flex flex-col gap-4">
+                    <a href="homepage.html" class="text-text-secondary hover:text-primary font-medium transition-colors">Home</a>
+                    <a href="about_us.html" class="text-text-secondary hover:text-primary font-medium transition-colors">About Us</a>
+                    <a href="homepage.html#services" class="text-text-secondary hover:text-primary font-medium transition-colors">Services</a>
+                    <a href="contact.html" class="text-text-primary hover:text-primary font-medium transition-colors">Contact</a>
+                    <a href="tel:5551234567" class="flex items-center gap-2 px-4 py-2 text-error border-2 border-error rounded-lg hover:bg-error hover:text-white transition-all duration-300 font-cta font-bold justify-center">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/>
+                        </svg>
+                        Emergency Contact
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden bg-gradient-to-br from-primary-50 via-background to-secondary-50 py-16 md:py-20">
+        <div class="container-custom">
+            <div class="max-w-4xl mx-auto text-center">
+                <div class="inline-flex items-center gap-2 px-4 py-2 bg-accent-50 rounded-full mb-6">
+                    <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                        <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
+                    </svg>
+                    <span class="text-sm font-cta font-bold text-accent-700">We're Here to Help 24/7</span>
+                </div>
+                
+                <h1 class="font-headline text-5xl lg:text-6xl text-text-primary mb-6 leading-tight">
+                    Get in <span class="text-primary">Touch</span> With Us
+                </h1>
+                
+                <p class="text-xl text-text-secondary leading-relaxed mb-8">
+                    Whether you have questions, need emergency support, or want to schedule care for your beloved pet, we're here for you. Your peace of mind is our priority.
+                </p>
+
+                <!-- Quick Contact Options -->
+                <div class="grid sm:grid-cols-3 gap-4 max-w-3xl mx-auto">
+                    <a href="tel:5551234567" class="flex flex-col items-center gap-3 p-6 bg-background rounded-xl shadow-soft hover:shadow-medium transition-all duration-300 group">
+                        <div class="p-4 bg-error-light rounded-full group-hover:bg-error transition-colors duration-300">
+                            <svg class="w-8 h-8 text-error group-hover:text-white transition-colors duration-300" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <p class="font-cta font-bold text-text-primary mb-1">Call Us</p>
+                            <p class="text-sm text-text-secondary">(555) 123-4567</p>
+                        </div>
+                    </a>
+
+                    <a href="mailto:care@happypaws.com" class="flex flex-col items-center gap-3 p-6 bg-background rounded-xl shadow-soft hover:shadow-medium transition-all duration-300 group">
+                        <div class="p-4 bg-primary-100 rounded-full group-hover:bg-primary transition-colors duration-300">
+                            <svg class="w-8 h-8 text-primary group-hover:text-white transition-colors duration-300" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/>
+                                <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <p class="font-cta font-bold text-text-primary mb-1">Email Us</p>
+                            <p class="text-sm text-text-secondary">care@happypaws.com</p>
+                        </div>
+                    </a>
+
+                    <button onclick="document.getElementById('liveChatModal').classList.remove('hidden')" class="flex flex-col items-center gap-3 p-6 bg-background rounded-xl shadow-soft hover:shadow-medium transition-all duration-300 group">
+                        <div class="p-4 bg-secondary-100 rounded-full group-hover:bg-secondary transition-colors duration-300">
+                            <svg class="w-8 h-8 text-secondary group-hover:text-white transition-colors duration-300" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M18 10c0 3.866-3.582 7-8 7a8.841 8.841 0 01-4.083-.98L2 17l1.338-3.123C2.493 12.767 2 11.434 2 10c0-3.866 3.582-7 8-7s8 3.134 8 7zM7 9H5v2h2V9zm8 0h-2v2h2V9zM9 9h2v2H9V9z" clip-rule="evenodd"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <p class="font-cta font-bold text-text-primary mb-1">Live Chat</p>
+                            <p class="text-sm text-text-secondary">Chat with us now</p>
+                        </div>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Decorative Elements -->
+        <div class="absolute -top-6 -right-6 w-32 h-32 bg-accent rounded-full opacity-10 blur-3xl"></div>
+        <div class="absolute -bottom-6 -left-6 w-40 h-40 bg-secondary rounded-full opacity-10 blur-3xl"></div>
+    </section>
+
+    <!-- Emergency Triage Section -->
+    <section class="section-padding bg-error-light/20">
+        <div class="container-custom">
+            <div class="max-w-4xl mx-auto">
+                <div class="bg-background rounded-2xl shadow-deep overflow-hidden">
+                    <div class="bg-error px-6 py-4">
+                        <div class="flex items-center gap-3">
+                            <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/>
+                            </svg>
+                            <h2 class="font-headline text-2xl text-white font-semibold">Emergency Triage Assessment</h2>
+                        </div>
+                    </div>
+                    
+                    <div class="p-8">
+                        <p class="text-text-secondary mb-6 leading-relaxed">
+                            If your pet is experiencing a medical emergency, please answer these quick questions to help us assess the urgency. For life-threatening situations, call <a href="tel:5551234567" class="text-error font-bold hover:underline">(555) 123-4567</a> immediately.
+                        </p>
+
+                        <form id="triageForm" class="space-y-6">
+                            <div>
+                                <label class="form-label">What is your pet experiencing? *</label>
+                                <select class="form-input" required>
+                                    <option value="">Select emergency type</option>
+                                    <option value="breathing">Difficulty breathing</option>
+                                    <option value="bleeding">Severe bleeding</option>
+                                    <option value="poisoning">Suspected poisoning</option>
+                                    <option value="trauma">Physical trauma/injury</option>
+                                    <option value="seizure">Seizure or collapse</option>
+                                    <option value="pain">Severe pain or distress</option>
+                                    <option value="other">Other emergency</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label class="form-label">How long has this been occurring? *</label>
+                                <select class="form-input" required>
+                                    <option value="">Select timeframe</option>
+                                    <option value="minutes">Just happened (minutes ago)</option>
+                                    <option value="hours">Within the last few hours</option>
+                                    <option value="today">Earlier today</option>
+                                    <option value="yesterday">Since yesterday</option>
+                                    <option value="longer">Longer than 24 hours</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label class="form-label">Is your pet conscious and responsive? *</label>
+                                <div class="flex gap-4">
+                                    <label class="flex items-center gap-2 cursor-pointer">
+                                        <input type="radio" name="conscious" value="yes" class="w-4 h-4 text-primary focus:ring-primary" required>
+                                        <span class="text-text-primary">Yes</span>
+                                    </label>
+                                    <label class="flex items-center gap-2 cursor-pointer">
+                                        <input type="radio" name="conscious" value="no" class="w-4 h-4 text-primary focus:ring-primary" required>
+                                        <span class="text-text-primary">No</span>
+                                    </label>
+                                    <label class="flex items-center gap-2 cursor-pointer">
+                                        <input type="radio" name="conscious" value="unsure" class="w-4 h-4 text-primary focus:ring-primary" required>
+                                        <span class="text-text-primary">Unsure</span>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="form-label">Your phone number for immediate callback *</label>
+                                <input type="tel" class="form-input" placeholder="(555) 123-4567" required>
+                            </div>
+
+                            <div class="bg-warning-light p-4 rounded-lg">
+                                <p class="text-sm text-text-primary">
+                                    <strong>Important:</strong> If your pet is unconscious, having difficulty breathing, bleeding severely, or has been poisoned, please call our emergency line immediately at <a href="tel:5551234567" class="text-error font-bold hover:underline">(555) 123-4567</a> or visit the nearest emergency veterinary clinic.
+                                </p>
+                            </div>
+
+                            <button type="submit" class="w-full btn-primary text-lg">
+                                Submit Emergency Assessment
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Contact Form Section -->
+    <section class="section-padding bg-background">
+        <div class="container-custom">
+            <div class="grid lg:grid-cols-2 gap-12 items-start">
+                <!-- Contact Form -->
+                <div class="card">
+                    <h2 class="font-headline text-3xl text-text-primary mb-6">Send Us a Message</h2>
+                    <p class="text-text-secondary mb-8">
+                        Have questions about our services? Want to schedule a consultation? Fill out the form below and we'll get back to you within 24 hours.
+                    </p>
+
+                    <form id="contactForm" class="space-y-6">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="form-label">Your Name *</label>
+                                <input type="text" class="form-input" placeholder="John Doe" required>
+                            </div>
+                            <div>
+                                <label class="form-label">Email Address *</label>
+                                <input type="email" class="form-input" placeholder="john@example.com" required>
+                            </div>
+                        </div>
+
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="form-label">Phone Number *</label>
+                                <input type="tel" class="form-input" placeholder="(555) 123-4567" required>
+                            </div>
+                            <div>
+                                <label class="form-label">Pet Name</label>
+                                <input type="text" class="form-input" placeholder="Max">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="form-label">Inquiry Type *</label>
+                            <select class="form-input" required>
+                                <option value="">Select inquiry type</option>
+                                <option value="general">General Question</option>
+                                <option value="booking">Service Booking</option>
+                                <option value="consultation">Schedule Consultation</option>
+                                <option value="pricing">Pricing Information</option>
+                                <option value="facility">Facility Tour Request</option>
+                                <option value="feedback">Feedback or Testimonial</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="form-label">Message *</label>
+                            <textarea class="form-input" rows="6" placeholder="Tell us how we can help you and your pet..." required></textarea>
+                        </div>
+
+                        <div>
+                            <label class="form-label">Preferred Contact Method</label>
+                            <div class="flex flex-wrap gap-4">
+                                <label class="flex items-center gap-2 cursor-pointer">
+                                    <input type="radio" name="contact_method" value="email" class="w-4 h-4 text-primary focus:ring-primary" checked>
+                                    <span class="text-text-primary">Email</span>
+                                </label>
+                                <label class="flex items-center gap-2 cursor-pointer">
+                                    <input type="radio" name="contact_method" value="phone" class="w-4 h-4 text-primary focus:ring-primary">
+                                    <span class="text-text-primary">Phone</span>
+                                </label>
+                                <label class="flex items-center gap-2 cursor-pointer">
+                                    <input type="radio" name="contact_method" value="text" class="w-4 h-4 text-primary focus:ring-primary">
+                                    <span class="text-text-primary">Text Message</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3">
+                            <input type="checkbox" id="newsletter" class="w-5 h-5 text-primary rounded focus:ring-primary mt-0.5">
+                            <label for="newsletter" class="text-sm text-text-secondary cursor-pointer">
+                                I'd like to receive pet care tips, seasonal advice, and special offers from Happy Paws
+                            </label>
+                        </div>
+
+                        <button type="submit" class="w-full btn-primary text-lg">
+                            Send Message
+                        </button>
+
+                        <p class="text-xs text-text-tertiary text-center">
+                            By submitting this form, you agree to our <a href="privacy_policy.html" class="text-primary hover:underline">Privacy Policy</a> and <a href="terms_and_conditions.html" class="text-primary hover:underline">Terms & Conditions</a>
+                        </p>
+                    </form>
+                </div>
+
+                <!-- Contact Information & Callback Scheduling -->
+                <div class="space-y-8">
+                    <!-- Contact Info Card -->
+                    <div class="card-surface">
+                        <h3 class="font-headline text-2xl text-text-primary mb-6">Contact Information</h3>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-start gap-4">
+                                <div class="p-3 bg-primary-50 rounded-lg flex-shrink-0">
+                                    <svg class="w-6 h-6 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p class="font-cta font-bold text-text-primary mb-1">Visit Us</p>
+                                    <p class="text-text-secondary">123 Pet Care Lane<br>New York, NY 10001</p>
+                                    <a href="javascript:void(0)" onclick="document.getElementById('mapModal').classList.remove('hidden')" class="text-primary text-sm hover:underline mt-2 inline-block">Get Directions →</a>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <div class="p-3 bg-error-light rounded-lg flex-shrink-0">
+                                    <svg class="w-6 h-6 text-error" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p class="font-cta font-bold text-text-primary mb-1">24/7 Emergency Line</p>
+                                    <a href="tel:5551234567" class="text-error hover:underline">(555) 123-4567</a>
+                                    <p class="text-sm text-text-secondary mt-1">Available for urgent pet care needs</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <div class="p-3 bg-primary-50 rounded-lg flex-shrink-0">
+                                    <svg class="w-6 h-6 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p class="font-cta font-bold text-text-primary mb-1">General Inquiries</p>
+                                    <a href="tel:5551234568" class="text-primary hover:underline">(555) 123-4568</a>
+                                    <p class="text-sm text-text-secondary mt-1">Mon-Fri: 8am-8pm | Sat-Sun: 9am-6pm</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <div class="p-3 bg-secondary-50 rounded-lg flex-shrink-0">
+                                    <svg class="w-6 h-6 text-secondary" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/>
+                                        <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p class="font-cta font-bold text-text-primary mb-1">Email Us</p>
+                                    <a href="mailto:care@happypaws.com" class="text-primary hover:underline">care@happypaws.com</a>
+                                    <p class="text-sm text-text-secondary mt-1">We respond within 24 hours</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Callback Scheduling Card -->
+                    <div class="card-surface">
+                        <h3 class="font-headline text-2xl text-text-primary mb-4">Schedule a Callback</h3>
+                        <p class="text-text-secondary mb-6">
+                            Prefer to talk? Schedule a convenient time for us to call you.
+                        </p>
+
+                        <form id="callbackForm" class="space-y-4">
+                            <div>
+                                <label class="form-label">Your Name *</label>
+                                <input type="text" class="form-input" placeholder="John Doe" required>
+                            </div>
+
+                            <div>
+                                <label class="form-label">Phone Number *</label>
+                                <input type="tel" class="form-input" placeholder="(555) 123-4567" required>
+                            </div>
+
+                            <div>
+                                <label class="form-label">Preferred Date *</label>
+                                <input type="date" class="form-input" min="2026-01-15" required>
+                            </div>
+
+                            <div>
+                                <label class="form-label">Preferred Time *</label>
+                                <select class="form-input" required>
+                                    <option value="">Select time slot</option>
+                                    <option value="morning">Morning (8am-12pm)</option>
+                                    <option value="afternoon">Afternoon (12pm-4pm)</option>
+                                    <option value="evening">Evening (4pm-8pm)</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label class="form-label">What would you like to discuss?</label>
+                                <textarea class="form-input" rows="3" placeholder="Brief description of your inquiry..."></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full btn-secondary">
+                                Schedule Callback
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Business Hours Card -->
+                    <div class="card-surface">
+                        <h3 class="font-headline text-2xl text-text-primary mb-4">Business Hours</h3>
+                        
+                        <div class="space-y-3">
+                            <div class="flex justify-between items-center py-2 border-b border-border">
+                                <span class="text-text-primary font-medium">Monday - Friday</span>
+                                <span class="text-text-secondary">8:00 AM - 8:00 PM</span>
+                            </div>
+                            <div class="flex justify-between items-center py-2 border-b border-border">
+                                <span class="text-text-primary font-medium">Saturday</span>
+                                <span class="text-text-secondary">9:00 AM - 6:00 PM</span>
+                            </div>
+                            <div class="flex justify-between items-center py-2 border-b border-border">
+                                <span class="text-text-primary font-medium">Sunday</span>
+                                <span class="text-text-secondary">9:00 AM - 6:00 PM</span>
+                            </div>
+                            <div class="flex justify-between items-center py-2">
+                                <span class="text-error font-cta font-bold">Emergency Services</span>
+                                <span class="text-error font-bold">24/7 Available</span>
+                            </div>
+                        </div>
+
+                        <div class="mt-6 p-4 bg-primary-50 rounded-lg">
+                            <p class="text-sm text-text-primary">
+                                <strong>Holiday Hours:</strong> We're open on most holidays with modified hours. Call ahead to confirm availability.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Location Map Section -->
+    <section class="section-padding bg-surface">
+        <div class="container-custom">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <h2 class="font-headline text-4xl lg:text-5xl text-text-primary mb-4">
+                    Visit Our <span class="text-primary">Facility</span>
+                </h2>
+                <p class="text-lg text-text-secondary">
+                    We'd love to show you around! Schedule a tour or drop by during business hours.
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-8">
+                <!-- Map Placeholder -->
+                <div class="relative rounded-2xl overflow-hidden shadow-deep h-96 lg:h-auto">
+                    <div class="absolute inset-0 bg-gradient-to-br from-primary-100 to-secondary-100 flex items-center justify-center">
+                        <div class="text-center">
+                            <svg class="w-20 h-20 text-primary mx-auto mb-4" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/>
+                            </svg>
+                            <p class="text-text-primary font-cta font-bold text-lg mb-2">Happy Paws Pet Care</p>
+                            <p class="text-text-secondary">123 Pet Care Lane, New York, NY 10001</p>
+                            <button onclick="document.getElementById('mapModal').classList.remove('hidden')" class="mt-4 btn-primary">
+                                View Interactive Map
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Directions & Parking Info -->
+                <div class="space-y-6">
+                    <div class="card">
+                        <div class="flex items-start gap-4 mb-4">
+                            <div class="p-3 bg-primary-50 rounded-lg flex-shrink-0">
+                                <svg class="w-6 h-6 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M12.395 2.553a1 1 0 00-1.45-.385c-.345.23-.614.558-.822.88-.214.33-.403.713-.57 1.116-.334.804-.614 1.768-.84 2.734a31.365 31.365 0 00-.613 3.58 2.64 2.64 0 01-.945-1.067c-.328-.68-.398-1.534-.398-2.654A1 1 0 005.05 6.05 6.981 6.981 0 003 11a7 7 0 1011.95-4.95c-.592-.591-.98-.985-1.348-1.467-.363-.476-.724-1.063-1.207-2.03zM12.12 15.12A3 3 0 017 13s.879.5 2.5.5c0-1 .5-4 1.25-4.5.5 1 .786 1.293 1.371 1.879A2.99 2.99 0 0113 13a2.99 2.99 0 01-.879 2.121z" clip-rule="evenodd"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="font-cta font-bold text-text-primary text-lg mb-2">Getting Here</h3>
+                                <p class="text-text-secondary text-sm leading-relaxed">
+                                    We're conveniently located in downtown New York, easily accessible by car or public transportation. Take the subway to 34th Street Station (lines B, D, F, M, N, Q, R, W) and walk 5 minutes east.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="flex items-start gap-4 mb-4">
+                            <div class="p-3 bg-secondary-50 rounded-lg flex-shrink-0">
+                                <svg class="w-6 h-6 text-secondary" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M8 16.5a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0zM15 16.5a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0z"/>
+                                    <path d="M3 4a1 1 0 00-1 1v10a1 1 0 001 1h1.05a2.5 2.5 0 014.9 0H10a1 1 0 001-1V5a1 1 0 00-1-1H3zM14 7a1 1 0 00-1 1v6.05A2.5 2.5 0 0115.95 16H17a1 1 0 001-1v-5a1 1 0 00-.293-.707l-2-2A1 1 0 0015 7h-1z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="font-cta font-bold text-text-primary text-lg mb-2">Parking Information</h3>
+                                <ul class="text-text-secondary text-sm space-y-2">
+                                    <li class="flex items-start gap-2">
+                                        <svg class="w-4 h-4 text-success mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                            <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                        </svg>
+                                        <span>Free parking lot behind building (20 spaces)</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <svg class="w-4 h-4 text-success mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                            <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                        </svg>
+                                        <span>Street parking available (metered)</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <svg class="w-4 h-4 text-success mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                            <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                        </svg>
+                                        <span>Public parking garage 2 blocks away</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <svg class="w-4 h-4 text-success mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                            <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                        </svg>
+                                        <span>Wheelchair accessible entrance and parking</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="flex items-start gap-4 mb-4">
+                            <div class="p-3 bg-accent-50 rounded-lg flex-shrink-0">
+                                <svg class="w-6 h-6 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="font-cta font-bold text-text-primary text-lg mb-2">Schedule a Facility Tour</h3>
+                                <p class="text-text-secondary text-sm mb-4">
+                                    See where your pet will stay! We offer complimentary facility tours Monday-Saturday. No appointment needed during business hours.
+                                </p>
+                                <a href="homepage.html" class="btn-accent">
+                                    Book a Tour
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section-padding bg-background">
+        <div class="container-custom">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <h2 class="font-headline text-4xl lg:text-5xl text-text-primary mb-4">
+                    Frequently Asked <span class="text-primary">Questions</span>
+                </h2>
+                <p class="text-lg text-text-secondary">
+                    Quick answers to common questions about contacting us and our services.
+                </p>
+            </div>
+
+            <div class="max-w-4xl mx-auto space-y-4">
+                <!-- FAQ Item 1 -->
+                <div class="card-surface">
+                    <button class="w-full flex items-center justify-between text-left" onclick="toggleFAQ(this)">
+                        <h3 class="font-cta font-bold text-text-primary text-lg pr-4">How quickly will you respond to my inquiry?</h3>
+                        <svg class="w-6 h-6 text-primary transition-transform duration-300 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </button>
+                    <div class="faq-content hidden mt-4 text-text-secondary">
+                        <p>We respond to all inquiries within 24 hours during business days. For emergency situations, call our 24/7 emergency line at (555) 123-4567 for immediate assistance. Urgent non-emergency inquiries are typically answered within 2-4 hours during business hours.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="card-surface">
+                    <button class="w-full flex items-center justify-between text-left" onclick="toggleFAQ(this)">
+                        <h3 class="font-cta font-bold text-text-primary text-lg pr-4">What constitutes a pet emergency?</h3>
+                        <svg class="w-6 h-6 text-primary transition-transform duration-300 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </button>
+                    <div class="faq-content hidden mt-4 text-text-secondary">
+                        <p>Pet emergencies include difficulty breathing, severe bleeding, suspected poisoning, seizures, collapse, inability to urinate, severe vomiting or diarrhea, eye injuries, or any situation where your pet appears to be in severe distress. If you're unsure, it's always better to call our emergency line. We're here to help assess the situation and provide guidance.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="card-surface">
+                    <button class="w-full flex items-center justify-between text-left" onclick="toggleFAQ(this)">
+                        <h3 class="font-cta font-bold text-text-primary text-lg pr-4">Can I schedule a consultation before booking services?</h3>
+                        <svg class="w-6 h-6 text-primary transition-transform duration-300 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </button>
+                    <div class="faq-content hidden mt-4 text-text-secondary">
+                        <p>Absolutely! We encourage all new clients to schedule a complimentary consultation. This gives you the opportunity to meet our team, tour our facility, discuss your pet's specific needs, and ask any questions. You can schedule a consultation by calling us, filling out the contact form, or using our callback scheduling feature on this page.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 4 -->
+                <div class="card-surface">
+                    <button class="w-full flex items-center justify-between text-left" onclick="toggleFAQ(this)">
+                        <h3 class="font-cta font-bold text-text-primary text-lg pr-4">Do you offer virtual consultations?</h3>
+                        <svg class="w-6 h-6 text-primary transition-transform duration-300 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </button>
+                    <div class="faq-content hidden mt-4 text-text-secondary">
+                        <p>Yes! We offer virtual consultations via video call for your convenience. This is perfect for initial discussions about your pet's needs, answering questions about our services, or follow-up conversations. Simply mention your preference for a virtual consultation when you contact us, and we'll schedule a video call at a time that works for you.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 5 -->
+                <div class="card-surface">
+                    <button class="w-full flex items-center justify-between text-left" onclick="toggleFAQ(this)">
+                        <h3 class="font-cta font-bold text-text-primary text-lg pr-4">What information should I have ready when contacting you?</h3>
+                        <svg class="w-6 h-6 text-primary transition-transform duration-300 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </button>
+                    <div class="faq-content hidden mt-4 text-text-secondary">
+                        <p>To help us serve you better, please have the following information ready: your pet's name, breed, age, and any special needs or medical conditions; your preferred service type and dates; any specific concerns or questions you have; and your contact information. For emergencies, have your pet's current symptoms and any relevant medical history available.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 6 -->
+                <div class="card-surface">
+                    <button class="w-full flex items-center justify-between text-left" onclick="toggleFAQ(this)">
+                        <h3 class="font-cta font-bold text-text-primary text-lg pr-4">Is there a best time to visit your facility?</h3>
+                        <svg class="w-6 h-6 text-primary transition-transform duration-300 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </button>
+                    <div class="faq-content hidden mt-4 text-text-secondary">
+                        <p>You're welcome to visit during any of our business hours! However, weekday mornings (9am-11am) and afternoons (2pm-4pm) tend to be quieter, allowing for more personalized attention during your tour. Weekend mornings are also great. We recommend calling ahead if you'd like a guided tour to ensure a staff member is available to show you around and answer your questions.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-text-primary text-white section-padding">
+        <div class="container-custom">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                <!-- Company Info -->
+                <div>
+                    <div class="flex items-center gap-3 mb-6">
+                        <svg class="w-10 h-10" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="24" cy="24" r="22" fill="white" opacity="0.1"/>
+                            <path d="M24 12C19.5817 12 16 15.5817 16 20C16 22.4183 17.0583 24.5917 18.7333 26.0667L24 31.3333L29.2667 26.0667C30.9417 24.5917 32 22.4183 32 20C32 15.5817 28.4183 12 24 12Z" fill="white"/>
+                            <ellipse cx="24" cy="19.5" rx="3" ry="3.5" fill="#4A90A4"/>
+                            <path d="M18 28C18 28 19.5 32 24 32C28.5 32 30 28 30 28" stroke="#7BB3A0" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                        <div>
+                            <h3 class="font-headline text-xl font-semibold">Happy Paws</h3>
+                            <p class="text-sm opacity-75">Pet Care</p>
+                        </div>
+                    </div>
+                    <p class="text-sm opacity-75 leading-relaxed mb-4">
+                        Professional pet care with personal love. Your pets are our family too.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="javascript:void(0)" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-white/20 transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-white/20 transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-white/20 transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="font-cta font-bold text-lg mb-6">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="homepage.html" class="text-sm opacity-75 hover:opacity-100 transition-opacity">Home</a></li>
+                        <li><a href="about_us.html" class="text-sm opacity-75 hover:opacity-100 transition-opacity">About Us</a></li>
+                        <li><a href="homepage.html#services" class="text-sm opacity-75 hover:opacity-100 transition-opacity">Services</a></li>
+                        <li><a href="contact.html" class="text-sm opacity-75 hover:opacity-100 transition-opacity">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div>
+                    <h4 class="font-cta font-bold text-lg mb-6">Our Services</h4>
+                    <ul class="space-y-3">
+                        <li><a href="homepage.html#services" class="text-sm opacity-75 hover:opacity-100 transition-opacity">Dog Boarding</a></li>
+                        <li><a href="homepage.html#services" class="text-sm opacity-75 hover:opacity-100 transition-opacity">Dog Daycare</a></li>
+                        <li><a href="homepage.html#services" class="text-sm opacity-75 hover:opacity-100 transition-opacity">Pet Grooming</a></li>
+                        <li><a href="homepage.html#services" class="text-sm opacity-75 hover:opacity-100 transition-opacity">Cat Boarding</a></li>
+                        <li><a href="homepage.html#services" class="text-sm opacity-75 hover:opacity-100 transition-opacity">Pet Training</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="font-cta font-bold text-lg mb-6">Contact Us</h4>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3">
+                            <svg class="w-5 h-5 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-sm opacity-75">123 Pet Care Lane<br>New York, NY 10001</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <svg class="w-5 h-5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
+                            </svg>
+                            <span class="text-sm opacity-75">(555) 123-4567</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <svg class="w-5 h-5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/>
+                                <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/>
+                            </svg>
+                            <span class="text-sm opacity-75">care@happypaws.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Bottom Footer -->
+            <div class="border-t border-white/10 pt-8">
+                <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+                    <p class="text-sm opacity-75">© 2026 Happy Paws Pet Care. All Rights Reserved.</p>
+                    <div class="flex gap-6">
+                        <a href="privacy_policy.html" class="text-sm opacity-75 hover:opacity-100 transition-opacity">Privacy Policy</a>
+                        <a href="terms_and_conditions.html" class="text-sm opacity-75 hover:opacity-100 transition-opacity">Terms & Conditions</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Live Chat Modal -->
+    <div id="liveChatModal" class="hidden fixed inset-0 z-50 overflow-y-auto">
+        <div class="flex items-center justify-center min-h-screen px-4 pt-4 pb-20 text-center sm:block sm:p-0">
+            <div class="fixed inset-0 transition-opacity bg-text-primary/75 backdrop-blur-sm" onclick="document.getElementById('liveChatModal').classList.add('hidden')"></div>
+            
+            <div class="inline-block align-bottom bg-background rounded-2xl text-left overflow-hidden shadow-hover transform transition-all sm:my-8 sm:align-middle sm:max-w-lg sm:w-full">
+                <div class="bg-secondary px-6 py-4">
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center gap-3">
+                            <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M18 10c0 3.866-3.582 7-8 7a8.841 8.841 0 01-4.083-.98L2 17l1.338-3.123C2.493 12.767 2 11.434 2 10c0-3.866 3.582-7 8-7s8 3.134 8 7zM7 9H5v2h2V9zm8 0h-2v2h2V9zM9 9h2v2H9V9z" clip-rule="evenodd"/>
+                            </svg>
+                            <div>
+                                <h3 class="font-headline text-xl text-white font-semibold">Live Chat</h3>
+                                <p class="text-xs text-white/75">We typically respond in minutes</p>
+                            </div>
+                        </div>
+                        <button onclick="document.getElementById('liveChatModal').classList.add('hidden')" class="text-white hover:text-secondary-100 transition-colors">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="px-6 py-8">
+                    <div class="bg-surface rounded-xl p-4 mb-6 h-64 overflow-y-auto">
+                        <div class="flex items-start gap-3 mb-4">
+                            <div class="w-8 h-8 bg-secondary rounded-full flex items-center justify-center flex-shrink-0">
+                                <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" clip-rule="evenodd"/>
+                                </svg>
+                            </div>
+                            <div class="bg-white rounded-lg p-3 shadow-soft">
+                                <p class="text-sm text-text-primary">Hi! Welcome to Happy Paws Pet Care. How can we help you and your furry friend today?</p>
+                                <p class="text-xs text-text-tertiary mt-1">Just now</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <form class="space-y-4">
+                        <div>
+                            <input type="text" class="form-input" placeholder="Your name" required>
+                        </div>
+                        <div>
+                            <input type="email" class="form-input" placeholder="Your email" required>
+                        </div>
+                        <div>
+                            <textarea class="form-input" rows="3" placeholder="Type your message here..." required></textarea>
+                        </div>
+                        <button type="submit" class="w-full btn-secondary">
+                            Start Chat
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Map Modal -->
+    <div id="mapModal" class="hidden fixed inset-0 z-50 overflow-y-auto">
+        <div class="flex items-center justify-center min-h-screen px-4 pt-4 pb-20 text-center sm:block sm:p-0">
+            <div class="fixed inset-0 transition-opacity bg-text-primary/75 backdrop-blur-sm" onclick="document.getElementById('mapModal').classList.add('hidden')"></div>
+            
+            <div class="inline-block align-bottom bg-background rounded-2xl text-left overflow-hidden shadow-hover transform transition-all sm:my-8 sm:align-middle sm:max-w-4xl sm:w-full">
+                <div class="bg-primary px-6 py-4">
+                    <div class="flex items-center justify-between">
+                        <h3 class="font-headline text-2xl text-white font-semibold">Location & Directions</h3>
+                        <button onclick="document.getElementById('mapModal').classList.add('hidden')" class="text-white hover:text-primary-100 transition-colors">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="p-8">
+                    <div class="bg-gradient-to-br from-primary-100 to-secondary-100 rounded-xl h-96 flex items-center justify-center mb-6">
+                        <div class="text-center">
+                            <svg class="w-24 h-24 text-primary mx-auto mb-4" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/>
+                            </svg>
+                            <p class="text-text-primary font-cta font-bold text-xl mb-2">Happy Paws Pet Care</p>
+                            <p class="text-text-secondary mb-4">123 Pet Care Lane, New York, NY 10001</p>
+                            <div class="flex gap-4 justify-center">
+                                <a href="https://maps.google.com/?q=123+Pet+Care+Lane+New+York+NY+10001" target="_blank" class="btn-primary">
+                                    Open in Google Maps
+                                </a>
+                                <a href="https://maps.apple.com/?q=123+Pet+Care+Lane+New+York+NY+10001" target="_blank" class="btn-outline">
+                                    Open in Apple Maps
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="card">
+                            <h4 class="font-cta font-bold text-text-primary mb-3">By Car</h4>
+                            <p class="text-sm text-text-secondary">From Manhattan: Take FDR Drive to 34th Street exit. Turn west on 34th Street, then north on 3rd Avenue. We're on the right after 2 blocks.</p>
+                        </div>
+                        <div class="card">
+                            <h4 class="font-cta font-bold text-text-primary mb-3">By Subway</h4>
+                            <p class="text-sm text-text-secondary">Take lines B, D, F, M, N, Q, R, or W to 34th Street Station. Exit at 6th Avenue and walk 5 minutes east to our location.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobileMenuBtn').addEventListener('click', function() {
+            document.getElementById('mobileMenu').classList.toggle('hidden');
+        });
+
+        // FAQ Toggle
+        function toggleFAQ(button) {
+            const content = button.nextElementSibling;
+            const icon = button.querySelector('svg');
+            
+            content.classList.toggle('hidden');
+            icon.style.transform = content.classList.contains('hidden') ? 'rotate(0deg)' : 'rotate(180deg)';
+        }
+
+        // Form Submissions
+        document.getElementById('triageForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Emergency assessment submitted! A team member will contact you immediately at the provided phone number.');
+            this.reset();
+        });
+
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for contacting Happy Paws! We\'ll respond to your inquiry within 24 hours.');
+            this.reset();
+        });
+
+        document.getElementById('callbackForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Callback scheduled successfully! We\'ll call you at your preferred time.');
+            this.reset();
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>
